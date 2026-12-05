@@ -1,25 +1,41 @@
-            #card {
-                border: 1px solid #ccc;
-                background-color: #fff;
-                border-radius: 10px;
-                box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-                padding: 20px;
-                margin: 20px auto;
-                max-width: 400px;
-                overflow: hidden;
-                text-align: center;
-            }
-            
-            #card img {
-                width: 100%;
-                border-radius: 10px;
-                margin-bottom: 15px;
-            }
-            
-            #card button {
-                border: none;
-                padding: 10px 20px;
-                border-radius: 15px;
-                cursor: pointer;
-                width: 60%;
-            }
+        #card {
+            border: 1px solid #ccc;
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            margin: 20px auto;
+            max-width: 400px;
+            overflow: hidden;
+            text-align: center;
+        }
+        
+        #card img {
+            width: 100%;
+            border-radius: 10px;
+            margin-bottom: 15px;
+        }
+        
+        #card button {
+            border: none;
+            padding: 10px 20px;
+            border-radius: 15px;
+            cursor: pointer;
+            width: 60%;
+        }
+        
+        #navbar {
+            border: solid;
+            border-radius: 5px;
+            text-align: center;
+            background-color: aquamarine;
+            margin: 0%;
+            margin: 20px auto;
+        }
+        
+        #navbar a {
+            text-decoration: none;
+            padding: 5px;
+            color: black;
+            padding: 10px;
+        }
